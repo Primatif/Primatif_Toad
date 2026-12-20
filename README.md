@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Toad Project Lifecycle](https://github.com/Primatif/Primatif_Toad/raw/main/assets/video.gif)](https://github.com/Primatif/Primatif_Toad/raw/main/assets/video.mp4)
+![toad CLI: one command line for many repositories, with an MCP server that gives AI agents shared context](assets/banner.png)
 
 ### Toad CLI
 
