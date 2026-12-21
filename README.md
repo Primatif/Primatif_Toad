@@ -6,7 +6,7 @@
 
 The modular meta-engineering platform.
 
-[![Version: v1.1.2](https://img.shields.io/badge/version-v1.1.2-green.svg)](Cargo.toml)
+[![Version: v0.1.2 alpha](https://img.shields.io/badge/version-v0.1.2--alpha-orange.svg)](CHANGELOG.md)
 [![CI](https://github.com/Primatif/Primatif_Toad/actions/workflows/ci.yml/badge.svg)](https://github.com/Primatif/Primatif_Toad/actions/workflows/ci.yml)
 [![Coverage: >80%](https://img.shields.io/badge/coverage-%3E80%25-brightgreen.svg)](Justfile)
 [![MSRV: 1.85+](https://img.shields.io/badge/MSRV-1.85+-orange.svg)](Cargo.toml)
@@ -19,6 +19,11 @@ The modular meta-engineering platform.
 
 ---
 </div>
+
+> [!WARNING]
+> **Toad is in alpha testing.** Commands, flags and file formats may change
+> between releases without notice, and some features are incomplete. Please
+> report problems in [Issues](https://github.com/Primatif/Primatif_Toad/issues).
 
 ## 💖 Support the Pond
 
@@ -66,7 +71,7 @@ configuration.
 
 See the [MCP Guide](docs/guides/MCP.md).
 
-## What's New in v1.1.x "Deep Croak"
+## What's New in v0.1.x "Deep Croak"
 
 - **Model Context Protocol (MCP):** A full-featured MCP server (`toad-mcp`) that exposes Toad's intelligence directly to AI agents.
 - **Rich Analytics:** Deep ecosystem insights including dependency graphs, velocity metrics, technical debt indicators, and composite health scoring.
